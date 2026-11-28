@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fclusters\u002F[id]","\u002Fcomponents\u002F[id]","\u002Fnames\u002F[slug]","\u002Ftypes\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
